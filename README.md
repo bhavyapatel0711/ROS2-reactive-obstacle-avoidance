@@ -1,4 +1,4 @@
-# Iron Rover Obstacle Avoidance
+# ROS2 Reactive Obstacle Avoidance
 
 A Gazebo mobile-robot project with a LiDAR-driven ROS 2 obstacle-avoidance node. The rover drives forward when clear, turns toward the more open side when blocked, and reverses when all three sampled directions are too close.
 
