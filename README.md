@@ -2,6 +2,8 @@
 
 A Gazebo mobile-robot project with a LiDAR-driven ROS 2 obstacle-avoidance node. The rover drives forward when clear, turns toward the more open side when blocked, and reverses when all three sampled directions are too close.
 
+Completed as part of [WinteROS 2025](https://gymkhana.iitb.ac.in/instiapp/event/winteros-bootcamp--electronics-and-robotics-club-c538d1c6), a ROS bootcamp conducted by the Electronics and Robotics Club (ERC), IIT Bombay. Package and asset provenance is documented in [Attribution](docs/ATTRIBUTION.md).
+
 ![Iron Rover beside an obstacle in its Gazebo world](docs/evidence/iron-rover-gazebo.png)
 
 This screenshot was captured from the project running in Gazebo. During that run, `tonystarklogic` logged an obstacle detection and a left turn. A still frame shows the robot and world; the motion decision is observable in the node log.
